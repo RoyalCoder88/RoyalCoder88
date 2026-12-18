@@ -1,4 +1,5 @@
 <div align="center">
+<img src="./assets/banner.png" width="100%" alt="Dorin Buraca"/>
 
 # 👋 Hey, I'm Dorin Buraca
 
