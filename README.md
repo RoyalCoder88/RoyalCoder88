@@ -1,9 +1,9 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.png">
+  <img src="./assets/hero.svg" width="100%" alt="Dorin Buraca — Software Engineer and Product Creator">
+</picture>
+
 <div align="center">
-<img src="./assets/banner.png" width="100%" alt="Dorin Buraca"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Turning+ideas+into+real+products;Building+cross-platform+mobile+apps;Creating+scalable+web+platforms;Connecting+software+with+hardware;Exploring+the+future+of+3D+printing" alt="Typing animation" />
-
-<br/>
 
 <a href="https://www.linkedin.com/in/buracadorin/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -21,7 +21,7 @@
 
 </div>
 
----
+![](./assets/pulse.svg)
 
 ## 🚀 About Me
 
@@ -47,7 +47,7 @@ real-world problem.
 - 🎮 Interested in game development and interactive experiences.
 - 🎨 Passionate about UI/UX, motion design and product aesthetics.
 
----
+![](./assets/pulse.svg)
 
 ## 🧰 Tech Stack
 
@@ -81,35 +81,35 @@ real-world problem.
 
 [![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,bash,vscode,apple&theme=dark)](https://skillicons.dev)
 
----
+![](./assets/pulse.svg)
 
-## 💡 What I'm Building
+## Selected projects
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| 📱 **UniPeople** | Mobile community platform with 50K+ downloads | Flutter, Dart |
-| 🌲 **Forestry Technology** | Digital forestry management and geospatial intelligence | React, Flutter, GIS |
-| 🏪 **Digital Marketplace** | Marketplace and business management ecosystem | React, Supabase |
-| 🧊 **3D Manufacturing Platform** | Interactive product design and customization | Next.js, Three.js |
-| 🤖 **Smart Devices** | Connected electronics and modular hardware | ESP32, BLE, IoT |
-| 🧩 **Interactive Products** | Bridging physical products and digital experiences | NFC, Embedded Systems |
+![UniPeople · Flutter, Dart](./assets/project-0.svg)
 
-🔒 Some projects are under private development.
-Public showcases will be available as they mature.
+![Forestry GIS · React, Flutter, GIS](./assets/project-1.svg)
 
----
+![Marketplace · React, Supabase](./assets/project-2.svg)
 
-## 📊 GitHub Analytics
+![3D Studio · Next.js, Three.js](./assets/project-3.svg)
 
-<div align="center">
+![Smart devices · ESP32, BLE](./assets/project-4.svg)
 
-<img width="75%" src="https://streak-stats.demolab.com?user=RoyalCoder88&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A855F7&currStreakLabel=8B5CF6" alt="GitHub Streak"/>
+![Interactive puzzles · NFC, embedded systems](./assets/project-5.svg)
 
-</div>
+Some projects are private or in development.
 
----
+![](./assets/pulse.svg)
 
-## 🌱 Currently Exploring
+## GitHub activity
+
+[![GitHub calendar totals, active days, public repositories and followers](./assets/stats.svg)](https://github.com/RoyalCoder88?tab=overview)
+
+![Contribution snake](./assets/snake.svg)
+
+![](./assets/pulse.svg)
+
+## Currently exploring
 
 - Advanced Three.js and browser-based 3D editors
 - Modular electronics and smart product architecture
@@ -117,16 +117,4 @@ Public showcases will be available as they mature.
 - Digital manufacturing and automated 3D printing workflows
 - Scalable infrastructure and cloud-native applications
 
----
-
-<div align="center">
-
-### ⚡ From an idea to a working product.
-
-*"I love building things that people can use, touch and experience."*
-
-<br/>
-
-**Let's build something extraordinary.**
-
-</div>
+<p align="center"><img src="./assets/db.svg" width="60" alt="DB"></p>
