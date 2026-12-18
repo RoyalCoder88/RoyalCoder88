@@ -93,15 +93,15 @@ real-world problem.
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| 📱 **UniPeople** | A mobile community platform with 50K+ downloads | Flutter, Dart |
-| 🌲 **eForest** | A digital ecosystem for forestry management and geospatial intelligence | React, Flutter, GIS, PostgreSQL |
-| 🏪 **AMANEO** | A digital marketplace and business management platform | React, Supabase |
-| 🧊 **PRINTORA Studio** | An interactive 3D product configurator and maker platform | Next.js, Three.js |
-| 🚪 **DOORLY** | A modular smart display and wireless control ecosystem | ESP32, BLE, 3D Printing |
-| 🤖 **ORBI** | An interactive smart companion with expressive digital emotions | ESP32, LVGL, Robotics |
-| 🧩 **PUZZLO X** | A smart physical puzzle with digital interactions and intelligent hints | NFC, Embedded Systems, Mobile |
+| 📱 **UniPeople** | Mobile community platform with 50K+ downloads | Flutter, Dart |
+| 🌲 **Forestry Technology** | Digital forestry management and geospatial intelligence | React, Flutter, GIS |
+| 🏪 **Digital Marketplace** | Marketplace and business management ecosystem | React, Supabase |
+| 🧊 **3D Manufacturing Platform** | Interactive product design and customization | Next.js, Three.js |
+| 🤖 **Smart Devices** | Connected electronics and modular hardware | ESP32, BLE, IoT |
+| 🧩 **Interactive Products** | Bridging physical products and digital experiences | NFC, Embedded Systems |
 
-*Some of these projects are currently in active development or early prototyping.*
+🔒 Some projects are under private development.
+Public showcases will be available as they mature.
 
 ---
 
@@ -123,13 +123,7 @@ real-world problem.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RoyalCoder88&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub Stats"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoyalCoder88&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&langs_count=8" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=RoyalCoder88&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6" alt="GitHub Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=RoyalCoder88&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A855F7&currStreakLabel=8B5CF6" alt="GitHub Streak"/>
 
 </div>
 
