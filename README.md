@@ -1,12 +1,6 @@
 <div align="center">
 <img src="./assets/banner.png" width="100%" alt="Dorin Buraca"/>
 
-# 👋 Hey, I'm Dorin Buraca
-
-### Full-Stack Developer · Mobile Developer · Product Creator
-
-**Building digital experiences, intelligent devices and real-world products.**
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Turning+ideas+into+real+products;Building+cross-platform+mobile+apps;Creating+scalable+web+platforms;Connecting+software+with+hardware;Exploring+the+future+of+3D+printing" alt="Typing animation" />
 
 <br/>
@@ -102,20 +96,6 @@ real-world problem.
 
 🔒 Some projects are under private development.
 Public showcases will be available as they mature.
-
----
-
-## 🧠 Areas of Interest
-
-- Cross-platform application development
-- Software architecture and scalable SaaS platforms
-- Artificial intelligence and workflow automation
-- Geographic information systems (GIS)
-- Embedded systems and connected devices
-- Interactive 3D experiences and WebGL
-- Parametric modeling and additive manufacturing
-- Human-computer interaction
-- Product design and entrepreneurship
 
 ---
 
